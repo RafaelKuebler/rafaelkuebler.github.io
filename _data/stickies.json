@@ -1,5 +1,37 @@
 [
   {
+    "datetime": "2026-12-24T09:00",
+    "text": "Christmas with the Family 🎄"
+  },
+  {
+    "datetime": "2026-12-13T16:00",
+    "text": "Christmas Market in the Rain 🎄☔️"
+  },
+  {
+    "datetime": "2026-12-13T10:00",
+    "text": "Dune Marathon! 🏜️"
+  },
+  {
+    "datetime": "2026-12-12T10:00",
+    "text": "Twilight Imperium Boardgaming 🪐"
+  },
+  {
+    "datetime": "2026-12-10T18:00",
+    "text": "Friend's Birthday Beers 🍻"
+  },
+  {
+    "datetime": "2026-12-09T18:00",
+    "text": "D&D Evening 🐉"
+  },
+  {
+    "datetime": "2026-12-07T18:00",
+    "text": "Hot Pot 🔥"
+  },
+  {
+    "datetime": "2026-12-06T10:00",
+    "text": "Baking Christmas Cookies 🍪"
+  },
+  {
     "datetime": "2026-12-05T17:00",
     "text": "Christmas party with friends 🎄"
   },
@@ -10,33 +42,5 @@
   {
     "datetime": "2026-12-04T19:00",
     "text": "Cocktails with the lads 🍸"
-  },
-  {
-    "datetime": "2026-11-30T18:00",
-    "text": "Mug Cake Groceries 🧁"
-  },
-  {
-    "datetime": "2026-11-29T13:00",
-    "text": "Friend's Wedding 💒"
-  },
-  {
-    "datetime": "2026-11-28T09:00",
-    "text": "Helping friends move 🚛"
-  },
-  {
-    "datetime": "2026-11-27T10:00",
-    "text": "Disassembling furniture 🪑"
-  },
-  {
-    "datetime": "2026-11-25T18:00",
-    "text": "D&D Evening 🐉"
-  },
-  {
-    "datetime": "2026-11-22T18:30",
-    "text": "Jazz Concert 🎷"
-  },
-  {
-    "datetime": "2026-11-21T17:00",
-    "text": "First Christmas Market 🎄"
   }
 ]
